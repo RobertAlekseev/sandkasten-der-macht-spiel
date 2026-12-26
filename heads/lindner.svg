@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Christian Lindner (Karikatur)</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M26 100 L34 84 L66 84 L74 100 Z" fill="#1f1f1f" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="42" y="74" width="16" height="14" fill="#f1caa8" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="25" cy="52" rx="5" ry="8" fill="#f1caa8" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="75" cy="52" rx="5" ry="8" fill="#f1caa8" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="50" cy="50" rx="25" ry="31" fill="#f1caa8" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M24 46 Q20 14 52 13 Q84 16 76 46 Q72 30 58 27 Q40 24 30 34 Z" fill="#8a6a3e" stroke="#1b1b1b" stroke-width="3"/><path d="M36 22 Q52 18 70 26" fill="none" stroke="#5f4826" stroke-width="2"/><path d="M25 56 Q28 82 50 82 Q72 82 75 56 Q68 70 50 66 Q32 70 25 56 Z" fill="#9a7a50" stroke="#1b1b1b" stroke-width="2.5"/><ellipse cx="38" cy="46" rx="5" ry="5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="39.5" cy="46.0" r="2.6" fill="#1b1b1b"/><ellipse cx="62" cy="46" rx="5" ry="5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="63.5" cy="46.0" r="2.6" fill="#1b1b1b"/><line x1="31" y1="38" x2="45" y2="37" stroke="#5f4826" stroke-width="3.5"/><line x1="55" y1="33" x2="69" y2="30" stroke="#5f4826" stroke-width="3.5"/><path d="M50 49 L47 59 L53 59" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><path d="M41 70 Q52 72 62 64" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M44 86 L50 92 L56 86 Z" fill="#ffe600" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+</svg>

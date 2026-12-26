@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Martin Sonneborn (Karikatur)</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M26 100 L34 84 L66 84 L74 100 Z" fill="#8e8e8e" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="42" y="74" width="16" height="14" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="25" cy="52" rx="5" ry="8" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="75" cy="52" rx="5" ry="8" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="50" cy="50" rx="25" ry="30" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M25 44 Q24 18 50 18 Q76 18 75 44 Q70 30 50 30 Q30 30 25 44 Z" fill="#a9a9a9" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="38" cy="47" rx="5" ry="2.5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="38" cy="48.25" r="2.4" fill="#1b1b1b"/><ellipse cx="62" cy="47" rx="5" ry="2.5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="62" cy="48.25" r="2.4" fill="#1b1b1b"/><line x1="45" y1="39" x2="31" y2="39" stroke="#777" stroke-width="3.5" stroke-linecap="round"/><line x1="55" y1="39" x2="69" y2="39" stroke="#777" stroke-width="3.5" stroke-linecap="round"/><path d="M50 50 L47 61 L53 61" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><path d="M42 70 L58 70" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M45 86 L50 98 L55 86 Z" fill="#c4161c" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+</svg>

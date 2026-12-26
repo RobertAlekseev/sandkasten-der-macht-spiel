@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Martin Sonneborn (Karikatur)</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M26 100 L34 84 L66 84 L74 100 Z" fill="#8e8e8e" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="42" y="74" width="16" height="14" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="25" cy="52" rx="5" ry="8" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="75" cy="52" rx="5" ry="8" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="50" cy="50" rx="25" ry="30" fill="#eec8a6" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M25 44 Q24 18 50 18 Q76 18 75 44 Q70 30 50 30 Q30 30 25 44 Z" fill="#a9a9a9" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="38" cy="47" rx="5" ry="2.5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="38" cy="48.25" r="2.4" fill="#1b1b1b"/><ellipse cx="62" cy="47" rx="5" ry="2.5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="62" cy="48.25" r="2.4" fill="#1b1b1b"/><line x1="45" y1="39" x2="31" y2="39" stroke="#777" stroke-width="3.5" stroke-linecap="round"/><line x1="55" y1="39" x2="69" y2="39" stroke="#777" stroke-width="3.5" stroke-linecap="round"/><path d="M50 50 L47 61 L53 61" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><path d="M42 70 L58 70" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M45 86 L50 98 L55 86 Z" fill="#c4161c" stroke="#1b1b1b" stroke-width="2"/><rect x="31" y="38" width="38" height="15" rx="7" fill="#eec8a6"/><path d="M32 42 L43 46 L32 50" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M68 42 L57 46 L68 50" fill="none" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="50" cy="70" rx="9" ry="7" fill="#eec8a6"/><ellipse cx="50" cy="70" rx="6" ry="5" fill="#5a1220" stroke="#1b1b1b" stroke-width="2.5"/><polygon points="14.0,9.0 15.6,13.7 20.7,13.8 16.7,16.9 18.1,21.7 14.0,18.8 9.9,21.7 11.3,16.9 7.3,13.8 12.3,13.7" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/><polygon points="86.0,6.0 87.4,10.1 91.7,10.1 88.3,12.7 89.5,16.9 86.0,14.4 82.5,16.9 83.7,12.7 80.3,10.2 84.6,10.1" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/><polygon points="90.0,35.0 91.2,38.4 94.8,38.5 91.9,40.6 92.9,44.0 90.0,42.0 87.1,44.0 88.1,40.6 85.2,38.5 88.8,38.4" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/>
+</g>
+</svg>

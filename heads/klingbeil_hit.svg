@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Lars Klingbeil (Karikatur)</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M26 100 L34 84 L66 84 L74 100 Z" fill="#2b2b2b" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="42" y="74" width="16" height="14" fill="#f0c9a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="19" cy="52" rx="5" ry="8" fill="#f0c9a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="81" cy="52" rx="5" ry="8" fill="#f0c9a6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="50" cy="50" rx="31" ry="30" fill="#f0c9a6" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M20 44 Q18 16 50 15 Q82 16 80 44 Q72 28 50 28 Q28 28 20 44 Z" fill="#3a2a1e" stroke="#1b1b1b" stroke-width="3"/><path d="M21 54 Q24 82 50 82 Q76 82 79 54 Q70 66 50 62 Q30 66 21 54 Z" fill="#4a3526" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="38" cy="45" rx="5" ry="5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="38" cy="45.0" r="2.6" fill="#1b1b1b"/><ellipse cx="62" cy="45" rx="5" ry="5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="62" cy="45.0" r="2.6" fill="#1b1b1b"/><line x1="45" y1="37.5" x2="31" y2="34.5" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round"/><line x1="55" y1="37.5" x2="69" y2="34.5" stroke="#3a2a1e" stroke-width="3.5" stroke-linecap="round"/><path d="M47 50 Q50 57 53 50" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><path d="M38 66 Q50 78 62 66 Z" fill="#fff" stroke="#1b1b1b" stroke-width="2.5"/><rect x="31" y="38" width="38" height="15" rx="7" fill="#f0c9a6"/><path d="M32 42 L43 46 L32 50" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M68 42 L57 46 L68 50" fill="none" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="50" cy="70" rx="9" ry="7" fill="#f0c9a6"/><ellipse cx="50" cy="70" rx="6" ry="5" fill="#5a1220" stroke="#1b1b1b" stroke-width="2.5"/><polygon points="14.0,9.0 15.6,13.7 20.7,13.8 16.7,16.9 18.1,21.7 14.0,18.8 9.9,21.7 11.3,16.9 7.3,13.8 12.3,13.7" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/><polygon points="86.0,6.0 87.4,10.1 91.7,10.1 88.3,12.7 89.5,16.9 86.0,14.4 82.5,16.9 83.7,12.7 80.3,10.2 84.6,10.1" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/><polygon points="90.0,35.0 91.2,38.4 94.8,38.5 91.9,40.6 92.9,44.0 90.0,42.0 87.1,44.0 88.1,40.6 85.2,38.5 88.8,38.4" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/>
+</g>
+</svg>

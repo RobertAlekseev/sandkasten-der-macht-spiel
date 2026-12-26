@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Sahra Wagenknecht (Karikatur)</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="50" cy="14" rx="17" ry="12" fill="#2a1c16" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M26 100 L34 84 L66 84 L74 100 Z" fill="#b3122a" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="42" y="74" width="16" height="14" fill="#f2d2b6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="27" cy="53" rx="5" ry="8" fill="#f2d2b6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="73" cy="53" rx="5" ry="8" fill="#f2d2b6" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="50" cy="51" rx="23" ry="31" fill="#f2d2b6" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M26 48 Q22 18 50 17 Q78 18 74 48 Q70 30 50 29 Q30 30 26 48 Z" fill="#2a1c16" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="39" cy="48" rx="5" ry="4" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="39" cy="48.5" r="2.6" fill="#1b1b1b"/><ellipse cx="61" cy="48" rx="5" ry="4" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="61" cy="48.5" r="2.6" fill="#1b1b1b"/><path d="M32 40 Q39 33 46 39 M54 39 Q61 33 68 40" fill="none" stroke="#2a1c16" stroke-width="3"/><path d="M50 51 L48 61 L53 61" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><path d="M43 70 Q50 67 57 70 Q50 75 43 70 Z" fill="#c4161c" stroke="#1b1b1b" stroke-width="1.5"/><path d="M40 84 L50 92 L60 84" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><rect x="31" y="39" width="38" height="15" rx="7" fill="#f2d2b6"/><path d="M32 43 L43 47 L32 51" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M68 43 L57 47 L68 51" fill="none" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="50" cy="71" rx="9" ry="7" fill="#f2d2b6"/><ellipse cx="50" cy="71" rx="6" ry="5" fill="#5a1220" stroke="#1b1b1b" stroke-width="2.5"/><polygon points="14.0,9.0 15.6,13.7 20.7,13.8 16.7,16.9 18.1,21.7 14.0,18.8 9.9,21.7 11.3,16.9 7.3,13.8 12.3,13.7" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/><polygon points="86.0,6.0 87.4,10.1 91.7,10.1 88.3,12.7 89.5,16.9 86.0,14.4 82.5,16.9 83.7,12.7 80.3,10.2 84.6,10.1" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/><polygon points="90.0,35.0 91.2,38.4 94.8,38.5 91.9,40.6 92.9,44.0 90.0,42.0 87.1,44.0 88.1,40.6 85.2,38.5 88.8,38.4" fill="#ffd400" stroke="#1b1b1b" stroke-width="1.5"/>
+</g>
+</svg>

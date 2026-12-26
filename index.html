@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sandkasten der Macht – Satire</title>
+<link rel="stylesheet" href="style.css?v=d428574">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Sandkasten">
+<meta name="theme-color" content="#c8161d">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img id="logo" src="logo/partei.svg" alt="" hidden>
+    <span id="wordmark" class="wordmark">Die PARTEI</span>
+    <h1>Sandkasten der Macht</h1>
+  </div>
+  <span class="head-right">
+    <button id="pause-button" class="mute" hidden title="Pause, Hilfe, Musik (Esc)">☰ Pause</button>
+    <button id="mute" class="mute" aria-pressed="false" title="Ton an oder aus">Ton an</button>
+    <span class="stamp">Satire</span>
+  </span>
+</header>
+
+<main>
+  <section id="menu" class="card">
+    <div class="hero" aria-hidden="true">
+      <div id="parade" class="parade"></div>
+      <div class="dune"></div>
+    </div>
+    <p class="lead">Vier Spitzenkräfte, ein Sandkasten. Wirf mit Schlamm in Parteifarben.
+      Wer am Ende den meisten Sand in seiner Farbe hat, regiert.</p>
+    <div class="field">1. Tippe deinen Kopf an</div>
+    <div id="heads" class="heads"></div>
+    <div class="field">2. Los</div>
+    <div class="actions">
+      <button id="resume" class="primary big" hidden>▶ Partie fortsetzen</button>
+      <button id="quick" class="primary big">▶ Sofort spielen</button>
+      <button id="blitz" class="big">⚡ Blitzwahl (90 s)</button>
+      <button id="coalition" class="big">🤝 Koalition</button>
+      <button id="campaign-open" class="big" aria-expanded="false">🗳️ Wahlkampf</button>
+      <button id="daily" class="big">📅 Tageswahl</button>
+      <button id="tutorial" class="big">🎓 Erste Partie mit Anleitung</button>
+      <label class="inline">Gegner zielen
+        <select id="quick-level" aria-label="Wie gut die Gegner zielen"></select>
+      </label>
+      <label class="inline" hidden>Gelände
+        <select id="terrain" aria-label="Gelände für Sofort spielen, Blitzwahl und Koalition"></select>
+      </label>
+    </div>
+    <p id="daily-note" class="daily-note muted"></p>
+    <div id="campaign" class="campaign" hidden>
+      <p class="muted">Fünf Wahlen vom Ortsbeirat bis Europa. Wer gewinnt, darf zur nächsten.</p>
+      <ol id="campaign-stages" class="stages"></ol>
+    </div>
+    <p class="muted">Du spielst sofort gegen drei Bots. Kein Name, kein Warten. Beim ersten Mal ist es eine Partie gegen einen Bot mit Anleitung.
+      Im Spiel: im Sandkasten ziehen, um zu zielen, dann „Werfen!“.
+      Die Blitzwahl dauert 90 Sekunden, alle werfen gleichzeitig.
+      Die Tageswahl ist jeden Tag für alle dieselbe Partie; es zählt der erste Lauf.
+      In der Koalition regierst du mit einem Partner: euer Sand zählt zusammen.</p>
+    <p id="error" class="error" role="alert"></p>
+    <details class="more">
+      <summary>Zu mehreren an diesem Gerät</summary>
+      <p class="muted">Ihr werft nacheinander und reicht das Gerät weiter. Kein Name, kein Code, kein Netz.</p>
+      <div class="actions">
+        <label class="inline">Wir sind
+          <select id="seats" aria-label="Wie viele an diesem Gerät spielen">
+            <option value="2">zu zweit</option>
+            <option value="3">zu dritt</option>
+            <option value="4">zu viert</option>
+          </select>
+        </label>
+        <label class="check"><input id="fill" type="checkbox" checked> freie Plätze mit Bots füllen</label>
+        <label class="check"><input id="as-coalition" type="checkbox"> als Koalition (1+3 gegen 2+4)</label>
+        <button id="together" class="primary">▶ Los</button>
+      </div>
+    </details>
+    <details id="online" class="more">
+      <summary>Mit Freunden oder online spielen</summary>
+      <label class="field">Dein Name
+        <input id="name" maxlength="16" autocomplete="off" placeholder="Wähler:in" enterkeyhint="done">
+      </label>
+      <div class="actions">
+        <button id="create">Privaten Raum eröffnen</button>
+        <span class="join">
+          <input id="code" maxlength="4" placeholder="CODE" autocomplete="off" enterkeyhint="done">
+          <button id="join">Beitreten</button>
+        </span>
+        <button id="open">Offenes Spiel suchen</button>
+      </div>
+      <label class="check"><input id="realtime" type="checkbox"> Privater Raum in Echtzeit statt in Zügen</label>
+    </details>
+    <details class="more">
+      <summary>Wer schlägt wen?</summary>
+      <div class="ring-help"></div>
+    </details>
+    <details class="more">
+      <summary id="orden-title">Orden</summary>
+      <ul id="orden-list" class="orden"></ul>
+    </details>
+    <details class="more">
+      <summary>Statistik</summary>
+      <dl id="stats-list" class="stats-list"></dl>
+      <button id="stats-reset" class="quiet">Statistik zurücksetzen</button>
+    </details>
+    <p id="ad-menu" class="ad"></p>
+    <div class="actions"><label class="check"><input id="papers" type="checkbox" checked> Fernschreiben und Bilanz zeigen</label><label class="check"><input id="patterns" type="checkbox"> Muster auf dem Parteisand (bei Farbenblindheit)</label><button id="quiz-open">🎓 Quiz: Kennst du die Thesen der PARTEI?</button></div>
+  </section>
+
+  <section id="quiz" class="card quiz" hidden>
+    <p id="quiz-step" class="muted"></p>
+    <h2 id="quiz-question"></h2>
+    <div id="quiz-answers" class="quiz-answers"></div>
+    <p id="quiz-note" class="quiz-note" role="status"></p>
+    <div class="actions">
+      <button id="quiz-next" class="primary" hidden>Weiter</button>
+      <button id="quiz-leave">Zum Menü</button>
+    </div>
+    <p id="quiz-sources" class="muted"></p>
+  </section>
+
+  <section id="lobby" class="card" hidden>
+    <h2>Raum <span id="room-code" class="code"></span></h2>
+    <p id="room-mode" class="muted"></p>
+    <ul id="players" class="players"></ul>
+    <div class="actions">
+      <button id="start" class="primary">Partie starten</button>
+      <button id="bot">Bot dazu</button>
+      <select id="bot-level" aria-label="Wie gut der Bot zielt"></select>
+      <button id="unbot">Bot raus</button>
+      <button id="leave-lobby">Raum verlassen</button>
+      <span id="lobby-hint" class="muted"></span>
+    </div>
+    <label id="twists-row" class="check"><input id="twists" type="checkbox" checked> Mit Sonderregel: jede Partie zieht eine zufällige</label>
+  </section>
+
+  <section id="game" hidden>
+    <p id="rotate" class="rotate">Dreh das Telefon quer, dann passt der Sandkasten auf den Bildschirm.</p>
+    <div id="hud" class="hud"></div>
+    <div id="poll" class="poll" title="Hochrechnung: Anteil jeder Farbe am Sand"></div>
+    <div class="stage">
+      <canvas id="canvas" width="960" height="480"></canvas>
+      <div id="districts" class="districts" hidden aria-label="Wahlkreise"></div>
+      <div id="coalition-score" class="coalition-score" hidden aria-label="Koalitionen"></div>
+      <div id="over" class="over" hidden>
+        <div class="over-box">
+          <p id="over-kicker" class="over-kicker">Vorläufiges amtliches Endergebnis</p>
+          <h2 id="over-title"></h2>
+          <p id="over-quote" class="joke"></p>
+          <p id="over-how" class="muted"></p>
+          <p id="over-campaign" class="over-campaign" hidden></p>
+          <p id="over-orden" class="over-orden" hidden></p>
+          <p id="over-daily" class="over-campaign" hidden></p>
+          <div id="over-bars" class="bars"></div>
+          <div id="over-stats" class="stats"></div>
+          <ul id="over-bilanz" class="bilanz" hidden></ul>
+          <p id="over-joke" class="joke"></p>
+          <p id="over-serious" class="serious"></p>
+          <div id="replay" class="replay" hidden>
+            <canvas id="replay-canvas" width="320" height="160" aria-label="Wurf der Partie in Zeitlupe"></canvas>
+            <p id="replay-caption" class="muted"></p>
+          </div>
+          <div class="actions centre">
+            <button id="next-election" class="primary" hidden>Nächste Wahl</button>
+            <button id="again" class="primary">Noch eine Runde</button>
+            <button id="over-leave">Zum Menü</button>
+            <button id="over-daily-share" class="primary" hidden>Ergebnis teilen</button>
+            <button id="over-replay" hidden>🎬 Wurf der Partie</button>
+            <button id="over-timelapse" hidden>⏩ Zeitraffer</button>
+            <button id="over-share">Bild teilen</button>
+            <button id="over-feedback" class="quiet">Rückmeldung</button>
+          </div>
+          <p id="ad-over" class="ad"></p>
+          <p id="over-hint" class="muted"></p>
+        </div>
+      </div>
+      <div id="chooser" class="over" hidden>
+        <div class="over-box">
+          <h2>Partei wechseln</h2>
+          <p id="chooser-note" class="muted"></p>
+          <div id="parties" class="parties"></div>
+          <p id="chooser-info" class="chooser-info"></p>
+          <div class="actions centre">
+            <button id="chooser-ok" class="primary" disabled>Wechseln</button>
+            <button id="chooser-cancel">Abbrechen</button>
+          </div>
+        </div>
+      </div>
+      <div id="pause" class="over" hidden>
+        <div class="over-box">
+          <h2>Pause</h2>
+          <p id="pause-note" class="muted"></p>
+          <div class="actions centre">
+            <button id="pause-on" class="primary">▶ Weiter</button>
+            <button id="pause-sound"></button>
+            <button id="pause-music" hidden></button>
+            <button id="pause-new">Neu starten</button>
+            <button id="pause-menu">Zum Menü</button>
+            <button id="pause-feedback" class="quiet">Rückmeldung</button>
+          </div>
+          <details class="more">
+            <summary>Wer schlägt wen?</summary>
+            <div class="ring-help"></div>
+          </details>
+        </div>
+      </div>
+      <div id="telex" class="over" hidden>
+        <div class="telex">
+          <p class="telex-head"><span>Bundeswahlleitung · Eilmeldung</span><span id="telex-file"></span></p>
+          <h2 id="telex-title"></h2>
+          <p id="telex-text"></p>
+          <p id="telex-fact" class="telex-fact"></p>
+          <button id="telex-ok">Zur Kenntnis genommen ▸</button>
+        </div>
+      </div>
+      <div id="handover" class="over" hidden>
+        <div class="over-box">
+          <p class="over-kicker">Gerät weitergeben</p>
+          <img id="handover-head" alt="" width="72" height="72">
+          <h2 id="handover-name"></h2>
+          <p class="muted">Die Uhr läuft erst, wenn du tippst.</p>
+          <div class="actions centre"><button id="handover-ok" class="primary big">Ich bin dran</button></div>
+        </div>
+      </div>
+      <div id="adbreak" class="over" hidden>
+        <div class="over-box">
+          <p class="over-kicker">Werbepause · Anzeige (Satire)</p>
+          <h2 id="adbreak-text"></h2>
+          <p class="muted">Gleich geht es weiter mit Ihrem Sandkasten.</p>
+          <div class="actions centre"><button id="adbreak-skip" class="primary" disabled></button></div>
+        </div>
+      </div>
+    </div>
+    <div id="matrix" class="matrix"></div>
+    <div class="controls">
+      <div class="side left">
+        <span class="drive">
+          <button id="left" aria-label="Nach links fahren">◀</button>
+          <button id="right" aria-label="Nach rechts fahren">▶</button>
+        </span>
+        <span id="fuel" class="fuel" title="Sprit: so weit kannst du in diesem Zug noch fahren"><i></i><b>Sprit</b></span>
+        <button id="speed" class="quiet" hidden aria-pressed="false" title="Die Züge der Bots laufen dreimal so schnell">▶▶ Vorspulen</button>
+        <button id="leave-game" class="quiet">Aufgeben</button>
+      </div>
+      <div class="side right">
+        <button id="fire" class="primary fire">Werfen!</button>
+        <button id="special" class="special" hidden></button>
+        <button id="foresee" class="skill"></button>
+        <button id="switch" class="skill"></button>
+        <button id="duck" class="skill" hidden></button>
+      </div>
+      <span class="muted keys">Maus zielt, Klick wirft. A/D fährt, Leertaste wirft, S Sonderwaffe, P Prognose, K Aussitzen, Esc Pause.</span>
+    </div>
+  </section>
+</main>
+
+<div id="coach" class="coach" role="dialog" aria-live="polite" hidden>
+  <b id="coach-title"></b>
+  <p id="coach-text"></p>
+  <div class="actions"><button id="coach-next" class="primary">Weiter</button><button id="coach-skip" class="quiet">Überspringen</button></div>
+</div>
+<div id="music" class="music" hidden>
+  <div id="music-frame"></div>
+  <button id="music-off" class="quiet">Musik aus</button>
+</div>
+<p id="fact-note" class="fact-note" hidden role="status"></p>
+<span id="poll-gain" class="poll-gain" hidden aria-hidden="true"></span>
+<button id="update" class="update" hidden>Neue Fassung da – neu laden</button>
+<div id="lost" class="lost" hidden role="status">Verbindung weg. Ich versuche es wieder …</div>
+<footer>
+  Satire. Inoffizieller Prototyp, keine offizielle Seite einer Partei. Die Köpfe sind selbst gezeichnete Karikaturen;
+  Namen und Parteifarben dienen allein der satirischen Zuordnung. Was die Köpfe sagen, ist erfunden.
+  <span id="legal"></span>
+  <span id="version"></span>
+</footer>
+<script src="config.js?v=d428574"></script>
+<script src="local.js?v=d428574"></script>
+<script src="app.js?v=d428574"></script>
+</body>
+</html>

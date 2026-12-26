@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Markus Söder (Karikatur)</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M26 100 L34 84 L66 84 L74 100 Z" fill="#1c3f7a" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="42" y="74" width="16" height="14" fill="#f0c5a0" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="18" cy="52" rx="5" ry="8" fill="#f0c5a0" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="82" cy="52" rx="5" ry="8" fill="#f0c5a0" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="50" cy="50" rx="32" ry="31" fill="#f0c5a0" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M19 42 Q18 16 50 15 Q82 16 81 42 Q74 27 50 27 Q26 27 19 42 Z" fill="#9c9c9c" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="37" cy="45" rx="5" ry="5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="37" cy="45.0" r="2.6" fill="#1b1b1b"/><ellipse cx="63" cy="45" rx="5" ry="5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="63" cy="45.0" r="2.6" fill="#1b1b1b"/><line x1="44" y1="37" x2="30" y2="35" stroke="#6f6f6f" stroke-width="4.5" stroke-linecap="round"/><line x1="56" y1="37" x2="70" y2="35" stroke="#6f6f6f" stroke-width="4.5" stroke-linecap="round"/><path d="M46 49 Q50 58 54 49" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><path d="M30 63 Q50 84 70 63 Z" fill="#fff" stroke="#1b1b1b" stroke-width="2.5"/><path d="M34 68 L66 68" stroke="#1b1b1b" stroke-width="1.5"/><path d="M62 74 Q78 70 90 80" fill="none" stroke="#1b1b1b" stroke-width="9"/><path d="M62 74 Q78 70 90 80" fill="none" stroke="#a8522a" stroke-width="5.5"/>
+</g>
+</svg>

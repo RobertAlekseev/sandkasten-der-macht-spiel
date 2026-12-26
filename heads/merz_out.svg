@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+<title>Friedrich Merz (Karikatur)</title>
+<g stroke-linejoin="round" stroke-linecap="round">
+
+<path d="M26 100 L34 84 L66 84 L74 100 Z" fill="#22304f" stroke="#1b1b1b" stroke-width="3"/>
+<rect x="42" y="74" width="16" height="14" fill="#efc7a4" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="29" cy="48" rx="5" ry="8" fill="#efc7a4" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="71" cy="48" rx="5" ry="8" fill="#efc7a4" stroke="#1b1b1b" stroke-width="3"/>
+<ellipse cx="50" cy="46" rx="21" ry="36" fill="#efc7a4" stroke="#1b1b1b" stroke-width="3"/>
+<path d="M29 40 Q26 22 34 16 Q31 28 33 40 Z" fill="#b9b9b9" stroke="#1b1b1b" stroke-width="2.5"/><path d="M71 40 Q74 22 66 16 Q69 28 67 40 Z" fill="#b9b9b9" stroke="#1b1b1b" stroke-width="2.5"/><ellipse cx="40" cy="45" rx="4.5" ry="4.5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="40" cy="45.0" r="2.2" fill="#1b1b1b"/><ellipse cx="60" cy="45" rx="4.5" ry="4.5" fill="#fff" stroke="#1b1b1b" stroke-width="2"/><circle cx="60" cy="45.0" r="2.2" fill="#1b1b1b"/><circle cx="40" cy="45" r="8" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><circle cx="60" cy="45" r="8" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><line x1="48" y1="45" x2="52" y2="45" stroke="#1b1b1b" stroke-width="2.5"/><line x1="46" y1="31" x2="34" y2="35" stroke="#8a8a8a" stroke-width="3.5" stroke-linecap="round"/><line x1="54" y1="31" x2="66" y2="35" stroke="#8a8a8a" stroke-width="3.5" stroke-linecap="round"/><path d="M50 50 L46 62 L52 62" fill="none" stroke="#1b1b1b" stroke-width="2.5"/><path d="M41 70 L59 69" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M46 86 L50 96 L54 86 Z" fill="#c4161c" stroke="#1b1b1b" stroke-width="2"/><rect x="31" y="34" width="38" height="15" rx="7" fill="#efc7a4"/><path d="M33 37 L43 47 M43 37 L33 47" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M57 37 L67 47 M67 37 L57 47" fill="none" stroke="#1b1b1b" stroke-width="3"/><ellipse cx="50" cy="66" rx="10" ry="6" fill="#efc7a4"/><path d="M42 65 L58 65" fill="none" stroke="#1b1b1b" stroke-width="3"/><path d="M49 65 L49 72 Q53 76 57 72 L57 65 Z" fill="#e0607a" stroke="#1b1b1b" stroke-width="2"/>
+</g>
+</svg>
